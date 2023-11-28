@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- BOX ICONS FROM A CDN -->
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="public/css/styles.css">
+
+        <!-- FAV ICON -->
+        <link rel="icon" type="image/x-icon" href="pu">
+
+        <title>NOB's</title>
+    </head>
+    <body>
+
+        <!-- hey ben :)
+        
+                this template is mostly a placeholder, please make sure
+                you verify Every line before making the site public, i
+                slipped in jokes and other things just for testing or
+                to fill up space LOL, i have done much back and forth
+                and have not spent time cleaning up old code. if there
+                is anything no longer being used you are Welcome to
+                clean it up as it wouldn't be a bad idea. or just
+                leave it untouched for now to play it safe lol
+        
+        -->
+
+        <!-- SCROLL TOP -->
+        <a href="#" class="scrolltop" id="scroll-top">
+            <i class='bx bx-chevron-up scrolltop__icon'></i>
+        </a>
+
+        <!-- HEADER -->
+        <header class="l-header" id="header">
+            <nav class="nav bd-container">
+                <a href="#" class="nav__logo">No Ordinary Burritos</a>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#menu" class="nav__link">Menu</a></li>
+                        <li class="nav__item"><a href="#locate" class="nav__link">Locate Us</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+
+                        <!-- THIS IS THE DARK MODE SWITCH! :)-->
+                        <li><i class='bx bx-moon change-theme' id="theme-button"></i></li>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <main class="l-main">
+            <!-- HOME -->
+            <section class="home" id="home">
+                <div class="home__container bd-container bd-grid">
+                    <div class="home__data">
+                        <h1 class="home__title">Wrap it up</h1>
+                        <h2 class="home__subtitle">Put our NOBs in <br> your mouth.</h2>
+                        <a href="#" class="button">View Menu</a>
+                    </div>
+                    
+                    <!-- 
+                        can not properly configure slideshow fade, carousel
+                        is temporarily removed until this issue can be
+                        resolved. check Line 274 of style.css !!!
+                    -->
+                    <img class="home__img" src="public/img/photos/hey.jpg">
+                </div>
+            </section>
+            
+            
+            <!-- ABOUT -->
+            <section class="about section bd-container" id="about">
+                <div class="about__container  bd-grid">
+                    <div class="about__data">
+                        <span class="section-subtitle about__initial">About</span>
+                        <h2 class="section-title about__initial">Family owned <br> since 2017.</h2>
+                        <!-- please make sure you adjust this before going live LMAO -->
+                        <p class="about__description">Learn about all the federal crimes we've committed, like tax evasion and larceny.</p>
+                        <a href="#" class="button">Our Story</a>
+                    </div>
+                    
+                    <!-- TODO:
+                            MAKE THIS A IMAGE CAROUSEL -->
+                    <img src="public/img/photos/badass.jpg" alt="" class="about__img">
+                </div>
+            </section>
+
+            <!-- MENU -->
+            <section class="menu section bd-container" id="menu">
+                <span class="section-subtitle">Menu</span>
+                <h2 class="section-title">Our Most Popular</h2>
+
+                <!-- NOTE:
+                
+                        NONE OF THIS IS THE MOST POPULAR 
+                        PLS ADJUST THIS MENU                !!!!!!!!!!!!!! < < < < < < 
+                        I WAS JUST FILLING UP SPACE LOL
+
+                -->
+
+                <!-- TODO:
+                        'bx bx-info-circle' is the Info icon, would like to have these
+                        list ingredients & other information about food items? maybe when
+                        hovered over?? something like that :)
+                !-->
+                <div class="menu__container bd-grid">
+                    <div class="menu__content">
+                        <img src="public/img/food/crunchwrap.jpg" alt="" class="menu__img">
+                        <h3 class="menu__name">Crunchwrap</h3>
+                        <span class="menu__detail">You know you want it. Come and get it.</span>
+                        <span class="menu__preci">$69.00</span>
+                        <a href="#" class="button menu__button"><i class='bx bx-info-circle'></i></a>
+                    </div>
+
+                    <div class="menu__content">
+                        <img src="public/img/food/jerkchicken.jpg" alt="" class="menu__img">
+                        <h3 class="menu__name">Jerk Chicken Tacos</h3>
+                        <span class="menu__detail">Topped with fresh Scotch Bonnet Mayo.</span>
+                        <span class="menu__preci">$4.20</span>
+                        <a href="#" class="button menu__button"><i class='bx bx-info-circle'></i></a>
+                    </div>
+                    
+                    <div class="menu__content">
+                        <img src="public/img/food/crunchwrap.jpg" alt="" class="menu__img">
+                        <h3 class="menu__name">This thing again</h3>
+                        <span class="menu__detail">I can't stop looking at it. I'm hungry now.</span>
+                        <span class="menu__preci">$6.66</span>
+                        <a href="#" class="button menu__button"><i class='bx bx-info-circle'></i></a>
+                    </div>
+                </div>
+            </section>
+
+            <!---- LOCATE US -->
+
+            <!-- TODO:
+            
+                CREATE SOME KIND OF EVENT SCHEDULE EMBEDDING WITH THE STREETFOODFINDER SERVICE!
+
+                IF YOU ARE WORRIED ABOUT STYLIZING, I CAN HELP :^)
+
+                maybe we can create a Events page or section instead of this ?? something to think about
+
+            -->
+ 
+            <section class="app section bd-container" id="locate">
+                <div class="app__container bd-grid">
+                    <div class="app__data">
+                        <span class="section-subtitle app__initial">Locate Us</span>
+                        <h2 class="section-title app__initial">Find us on StreetFoodFinder</h2>
+                        <p class="app__description">Never miss an event with the SFF app. View our full schedule, get notifications, and more!</p>
+                        <div class="app__stores">
+                            <a href="#"><img src="public/img/app1.png" alt="" class="app__store"></a>
+                            <a href="#"><img src="public/img/app2.png" alt="" class="app__store"></a>
+                        </div>
+                    </div>
+
+                    <img src="public/img/sff.webp" alt="" class="app__img">
+                </div>
+            </section>
+
+            <!-- CONTACT US -->
+            <section class="contact section bd-container" id="contact">
+                <div class="contact__container bd-grid">
+                    <div class="contact__data">
+                        <span class="section-subtitle contact__initial">Contact</span>
+                        <h2 class="section-title contact__initial">Reach out and touch us</h2>
+                        <p class="contact__description">Want to book us for an event, order our signature sauces, or tell us how awesome we are? Reach out to us here!</p>
+                    </div>
+
+                    <div class="contact__button">
+                        <a href="#" class="button">Contact us now</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+
+        <!-- TO DO:
+            MOST OF THE FOOTER IS PLACEHOLDER!
+                WILL NEED MODIFICATIONS AS PAGES
+                    ARE ADDED AND DECIDED ON, PLEASE CHANGE
+                        THE PLACEHOLDERS BEFORE GOING LIVE!!! -->
+
+        <footer class="footer section bd-container">
+            <div class="footer__container bd-grid">
+                <div class="footer__content">
+                    <a href="#" class="footer__logo">No Ordinary Burrito's</a>
+                    <span class="footer__description">Family owned and operated food trailer in Central Florida.</span>
+                    <div>
+                        <a href="https://www.facebook.com/NOBsNow1" class="footer__social"><i class='bx bxl-facebook'></i></a>
+                        <a href="https://www.instagram.com/nobsnow1" class="footer__social"><i class='bx bxl-instagram'></i></a>
+                        <a href="https://twitter.com/nobsnow1" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                    </div>
+                </div>
+
+                <!-- if you accidentally publish the site with these footer
+                        links i will die laughing lol please don't -->
+                <div class="footer__content">
+                    <h3 class="footer__title">Events</h3>
+                    <ul>
+                        <li><a href="#" class="footer__link">Book Us</a></li>
+                        <li><a href="#" class="footer__link">(^_^)</a></li>
+                        <li><a href="#" class="footer__link">Joe mama</a></li>
+                        <li><a href="#" class="footer__link">Some other stuff idk</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__content">
+                    <h3 class="footer__title">Information</h3>
+                    <ul>
+                        <li><a href="#" class="footer__link">Our Story</a></li>
+                        <li><a href="#" class="footer__link">Menu & Sauces</a></li>
+                        <li><a href="#" class="footer__link">Where to find us</a></li>
+                        <li><a href="#" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__content">
+                    <h3 class="footer__title">Credits</h3>
+                    <ul>
+                        <li><a href="https://www.github.com/benStella">Ben Stella</a></li>
+                        <li><a href="https://www.github.com/catfxngs">catfxngs</a></li>
+                        <li>Source Code</li> <!-- TO DO: ADD THIS LATER? -->
+                    </ul>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; 2023 NOBS NOW. MIT License.</p>
+        </footer>
+
+        <!-- SCROLL REVEAL -->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!-- MAIN JS -->
+        <script src="public/js/main.js"></script>
+    </body>
+</html>
