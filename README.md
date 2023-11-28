@@ -6,7 +6,7 @@ Website for a local food truck in Brevard County, Florida.
 This is a rewrite under active development. 
 
 ## Site
-The original link is [nobsnow.com](https://nobsnow.com/), but you can also find the GitHub Pages deployment [here](https://benstella.github.io/NOBs/).
+The site is live at [nobsnow.com](https://nobsnow.com/), but you can find this rewrite's GitHub Pages deployment [here](https://catfxngs.github.io/NOBs-New/).
 
 ## Other Links
 
