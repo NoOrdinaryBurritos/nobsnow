@@ -1,0 +1,61 @@
+#About {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+}
+
+#About h1, #About h2 {
+    justify-content: center;
+
+}
+
+#About span {
+    font-weight: bolder;
+}
+
+.Story {
+    background-color: var(--primary-color);
+    margin-right: 19%;
+    margin-left: 19%;
+    padding: 20px;
+}
+
+.heading {
+    font-size: x-large;
+    justify-content: center;
+}
+/* 
+@media screen and (max-width: 320px) {
+    #About {
+        position: relative;
+        right: 24vw;
+        margin: 0vw -27vw;
+    }    
+}
+
+@media screen and (max-width: 375px) {
+    #About {
+        position: relative;
+        right: 20vw;
+        margin: 0vw -20vw;
+    }    
+}
+
+@media screen and (max-width: 768px) {
+    #About {
+        position: relative;
+        right: 8vw;
+        margin: 0vw -8vw;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    #About {
+        /* position: relative; */
+        left: 0vw;
+    }
+} */
+
+
+
