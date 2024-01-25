@@ -436,7 +436,7 @@ img {
   text-align: center;
 }
 .contact__description {
-  margin-bottom: var(--mb-3);
+  margin-bottom: var(--mb-);
 }
 
 /*========== FOOTER ==========*/
