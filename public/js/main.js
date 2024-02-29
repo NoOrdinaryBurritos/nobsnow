@@ -59,11 +59,15 @@ function scrollTop(){
 }
 window.addEventListener('scroll', scrollTop)
 
+function scrollBot(){
+    
+}
+
 // ! DARK LIGHT THEME ! // 
 const themeButton = document.getElementById('theme-button')
 const darkTheme = 'dark-theme'
 const iconTheme = 'bx-sun'
-
+window.addEventListener('scroll', scrollHeader)
 // Previously selected topic (if user selected)
 const selectedTheme = localStorage.getItem('selected-theme')
 const selectedIcon = localStorage.getItem('selected-icon')
