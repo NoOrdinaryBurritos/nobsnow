@@ -81,7 +81,9 @@ body {
   margin: var(--header-height) 0 0 0;
   font-family: var(--body-font);
   font-size: var(--normal-font-size);
-  background-color: var(--body-color);
+  background-image: url('../img/tortilla.jpg');
+  background-position: center;;
+  background-size: auto;
   color: var(--text-color);
   line-height: 1.6;
 }
@@ -129,6 +131,7 @@ img {
   width: calc(100% - 2rem);
   margin-left: var(--mb-2);
   margin-right: var(--mb-2);
+  background-color: white;
 }
 
 .bd-grid {
