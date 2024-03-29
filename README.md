@@ -1,12 +1,20 @@
-# No Ordinary Burritos: RE
+# No Ordinary Burritos
 <img src="public/img/nobs-burrito.png" alt="NOBs Logo" width="200"/>
 
-Website for a local food truck in Brevard County, Florida.
-
-This is a rewrite under active development. 
+Website for a local food truck in Florida's Space Coast.
+> [!NOTE]
+> This is a rewrite under active development.
 
 ## Site
-The site is live at [nobsnow.com](https://nobsnow.com/), but you can find this rewrite's GitHub Pages deployment [here](https://catfxngs.github.io/NOBs-New/).
+The official website is live at [nobsnow.com](https://nobsnow.com/), and where the `main` branch will *eventually* deploy.
+
+A GitHub Pages deployment is created [here](https://catfxngs.github.io/NOBs-New/) for the `dev` branch.
+
+Currently, the project is a static site utilizing **HTML**, **CSS/SCSS**, **JavaScript**, and the **Bootstrap** framework.
+
+## Contribute
+
+(TODO) No contribution guidelines are provided at this time.
 
 ## Other Links
 
