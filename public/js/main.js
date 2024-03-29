@@ -110,3 +110,25 @@ sr.reveal(`.home__data, .home__img,
     interval: 200
 })
 
+// Carouesl slideshow animation! Finally!
+document.addEventListener('DOMContentLoaded', function() {
+    let index = 0;
+    const images = document.querySelectorAll('.carousel .home__img'); // Selects all images in the carousel
+
+    function changeImage() {
+        const currentIndex = index;
+        index = (index + 1) % images.length; // Move to the next image
+        images[index].classList.add('active'); // Adds active class to image being loaded (style.css 261-263)
+
+        // Remove the active class from the current image after a delay
+        // This seems weird, but it prevents a transition overlap
+        setTimeout(() => {
+            images[currentIndex].classList.remove('active');
+        }, 1000); // This should be identical to transition duration (style.css 258)
+    }
+
+    // Changes image every 4 seconds
+    // THIS is the value you want to change to shorten or lengthen the time a image displays!
+    // Check the home__img class in style.css to change the animation length and effect :)
+    setInterval(changeImage, 4000);
+});

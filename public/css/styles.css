@@ -255,7 +255,7 @@ img {
   justify-self: center;
   border-radius: 0.5rem;
   opacity: 0; /* Hides image by default, when inactive */
-  transition: opacity 1s ease-in-out; /* Slideshow transition */
+  transition: opacity 1s ease-in-out; /* Slideshow transition, equal to main.js (127) */
   position: absolute; /* Keeps images in the same spot to fade */
 }
 .home__img.active {
@@ -265,66 +265,6 @@ img {
 .carousel {
   position: relative;
   height: 400px;
-}
-
-/*========== SLIDshow test ==========*/
-
-
-
-/*========== HOME SLIDESHOW ==========*/
-
-/*
-
-    THIS REALLY NEEDS SOME WORK, IT IS NOT
-    CURRENTLY BEING USED UNTIL IT'S FIXED!
-
-*/
-
-.homeSlides {
-  display: flex;
-  position: relative;
-  justify-content: flex-end;
-  background-position: right;
-  background-size: cover;
-  width: 280px;
-  border-radius: 0.5rem;
-}
-
-#img1{
-  position: absolute;
-  z-index: 4;
-  animation: xfade 20s -0s infinite;
-  animation-timing-function: ease-in-out;
-}
-
-#img2{
-  position: absolute;
-  z-index: 3;
-  animation: xfade 20s -5s infinite;
-  animation-timing-function: ease-in-out;
-}
-
-#img3{
-  position: absolute;
-  z-index: 2;
-  animation: xfade 20s -10s infinite;
-  animation-timing-function: ease-in-out;
-}
-
-#img4{
-  position: absolute;
-  z-index: 1;
-  animation: xfade 20s -15s infinite;
-  animation-timing-function: ease-in-out;
-}
-
-@keyframes xfade{
-
-     0% {opacity: 0;}
-    20% {opacity: 1;}
-    33% {opacity: 1;}
-    53% {opacity: 0;}
-    100% {opacity: 0;}
 }
 
 /*========== BUTTONS ==========*/
