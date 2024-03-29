@@ -254,7 +254,22 @@ img {
   width: 300px;
   justify-self: center;
   border-radius: 0.5rem;
+  opacity: 0; /* Hides image by default, when inactive */
+  transition: opacity 1s ease-in-out; /* Slideshow transition */
+  position: absolute; /* Keeps images in the same spot to fade */
 }
+.home__img.active {
+  opacity: 1; /* Makes active image visible*/
+}
+
+.carousel {
+  position: relative;
+  height: 400px;
+}
+
+/*========== SLIDshow test ==========*/
+
+
 
 /*========== HOME SLIDESHOW ==========*/
 
@@ -439,6 +454,7 @@ img {
 /*========== CONTACT ==========*/
 .contact__container {
   text-align: center;
+  margin: 0 var(--mb-6);
 }
 .contact__description {
   margin-bottom: var(--mb-);
@@ -446,8 +462,10 @@ img {
 
 /*========== FOOTER ==========*/
 .footer__container {
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  row-gap: 2rem;
+  display: flex;
+  justify-content: space-between; /* This will add equal space between each item */
+  flex-wrap: wrap;
+  margin: 0 var(--mb-6);
 }
 .footer__logo {
   font-size: var(--h3-font-size);
@@ -458,6 +476,7 @@ img {
   display: block;
   font-size: var(--small-font-size);
   margin: 0.25rem 0 var(--mb-3);
+  max-width: 250px;
 }
 .footer__social {
   font-size: 1.5rem;
