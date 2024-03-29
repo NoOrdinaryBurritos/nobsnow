@@ -10,7 +10,7 @@ The official website is live at [nobsnow.com](https://nobsnow.com/), and where t
 
 A GitHub Pages deployment is created [here](https://catfxngs.github.io/NOBs-New/) for the `dev` branch.
 
-Currently, the project is a static site utilizing **HTML**, **CSS/SCSS**, **JavaScript**, and the **Bootstrap** framework.
+Currently, the project is a static site utilizing **HTML**, **CSS/SCSS**, and **JavaScript**.
 
 ## Contribute
 
