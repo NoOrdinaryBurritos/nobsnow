@@ -102,12 +102,14 @@ const sr = ScrollReveal({
 });
 
 sr.reveal(`.home__data, .home__img,
+            .home__carousel,
             .about__data, .about__img,
             .services__content, .menu__content,
+            .menu__full, #locate-us,
             .app__data, .app__img,
             .contact__data, .contact__button,
             .footer__content`, {
-    interval: 200
+    interval: 100
 })
 
 // Carouesl slideshow animation! Finally!

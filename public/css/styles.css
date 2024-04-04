@@ -262,7 +262,7 @@ img {
   opacity: 1; /* Makes active image visible*/
 }
 
-.carousel {
+.home__carousel {
   position: relative;
   height: 400px;
 }
@@ -370,6 +370,9 @@ img {
   font-size: 1.25rem;
   padding: 0.625rem 0.813rem;
   border-radius: 0.5rem 0 0.5rem 0;
+}.menufull__container {
+  display: grid; /* Makes the container a grid */
+  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal-width columns to display menus */
 }
 
 /*========== APP ==========*/
