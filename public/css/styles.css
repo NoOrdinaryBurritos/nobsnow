@@ -549,7 +549,7 @@ img {
 /* Sidebar fix for mobile */
 @media screen and (max-width: 575px) {
   .home__container {
-    height: calc(100vh - var(--header-height));
+    height: calc(120vh - var(--header-height)); /* This will probably need tweaking based on viewport variations!! */
     padding-top: var(--header-height); /* Padding equal to height of nav bar to prevent overlap! */
     align-content: center;
   }
