@@ -243,6 +243,9 @@ img {
 .home__data{
   text-align: center;
 }
+.home__logo {
+  width: 200px;
+}
 .home__title {
   font-size: var(--biggest-font-size);
   color: var(--second-color);
