@@ -251,7 +251,7 @@ img {
   margin-bottom: var(--mb-4);
 }
 .home__img {
-  width: 300px;
+  width: 400px;
   justify-self: center;
   border-radius: 0.5rem;
   opacity: 0; /* Hides image by default, when inactive */
@@ -265,6 +265,9 @@ img {
 .home__carousel {
   position: relative;
   height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /*========== BUTTONS ==========*/
