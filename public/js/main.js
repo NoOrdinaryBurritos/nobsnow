@@ -112,10 +112,10 @@ sr.reveal(`.home__data, .home__img,
     interval: 100
 })
 
-// Carouesl slideshow animation! Finally!
+// ! HOME IMAGE CAROUSEL ! //
 document.addEventListener('DOMContentLoaded', function() {
     let index = 0;
-    const images = document.querySelectorAll('.carousel .home__img'); // Selects all images in the carousel
+    const images = document.querySelectorAll('.home__carousel .home__img'); // Selects all images in the carousel
 
     function changeImage() {
         const currentIndex = index;
