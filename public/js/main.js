@@ -134,3 +134,4 @@ document.addEventListener('DOMContentLoaded', function() {
     // Check the home__img class in style.css to change the animation length and effect :)
     setInterval(changeImage, 4000);
 });
+
