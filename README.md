@@ -14,7 +14,13 @@ Currently, the project is a static site utilizing **HTML**, **CSS/SCSS**, and **
 
 ## Contribute
 
-(TODO) No contribution guidelines are provided at this time.
+While all contributions are appreciated, please carefully read [the docs](docs/contribute.md) before working in the repository. 
+
+## Legal
+
+All code is MIT licensed and free to use. Please don't use any No Ordinary Burritos brand, logos, or similar content without explicit written permissions.
+
+Contact nobsnow1@gmail.com for related inquiries.
 
 ## Other Links
 
