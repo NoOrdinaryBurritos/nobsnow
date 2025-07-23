@@ -24,4 +24,8 @@ Contact nobsnow1@gmail.com for related inquiries.
 
 ## Other Links
 
-[<img src="public/img/socials/facebook.svg" alt="Facebook" width="50"/>](https://www.facebook.com/NOBsNow1) [<img src="public/img/socials/X.svg" alt="X/Twitter" width="50"/>](https://twitter.com/nobsnow1) [<img src="public/img/socials/instagram.svg" alt="Instagram" width="50"/>](https://www.instagram.com/nobsnow1) [<img src="public/img/socials/sff.png" alt="SFF" width="50"/>](https://streetfoodfinder.com/NOBsNow1)
+[<img src="public/img/socials/facebook.svg" alt="Facebook" width="50"/>](https://www.facebook.com/NOBsNow1)
+[<img src="public/img/socials/X.svg" alt="X/Twitter" width="50"/>](https://twitter.com/nobsnow1)
+[<img src="public/img/socials/instagram.svg" alt="Instagram" width="50"/>](https://www.instagram.com/nobsnow1)
+[<img src="public/img/socials/tiktok.svg" alt="TikTok" width="50"/>](https://tiktok.com/nobsnow1)
+[<img src="public/img/socials/sff.png" alt="SFF" width="50"/>](https://streetfoodfinder.com/NOBsNow1)
