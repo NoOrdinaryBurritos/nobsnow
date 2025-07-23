@@ -125,6 +125,13 @@ img {
   font-weight: var(--font-medium);
   margin-bottom: var(--mb-1);
 }
+.section-note {
+  display: block;
+  text-align: center;
+  color: var(--text-color-light);
+  font-size: var(--small-font-size);
+  margin-bottom: var(--mb-3);
+}
 
 /*========== LAYOUT ==========*/
 .bd-container {
