@@ -83,8 +83,9 @@ body {
   font-family: var(--body-font);
   font-size: var(--normal-font-size);
   background-image: url('../img/background.jpg');
-  background-position: center;;
-  background-size: auto;
+  background-position: top center;
+  background-size: cover;
+  background-repeat: repeat-y;
   color: var(--text-color);
   line-height: 1.6;
 }
