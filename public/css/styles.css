@@ -248,12 +248,13 @@ img {
 .home__container {
   height: calc(100vh - var(--header-height));
   align-content: center;
+  align-items: center;
 }
 .home__data{
   text-align: center;
 }
 .home__logo {
-  width: 200px;
+  width: 300px;
 }
 .home__title {
   font-size: var(--biggest-font-size);
@@ -283,6 +284,17 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+/* Weird fix to center the carousel and home container */
+.home__container .home.section {
+  padding: 0;
+  margin: 0;
+}
+
+.home__container .home.section.bd-container {
+  margin: 0;
+  background-color: transparent;
 }
 
 /*========== BUTTONS ==========*/
