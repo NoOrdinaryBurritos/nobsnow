@@ -6,9 +6,9 @@ Website for a local food truck in Florida's Space Coast.
 > This is a rewrite under active development.
 
 ## Site
-The official website is live at [nobsnow.com](https://nobsnow.com/), and where the `main` branch will *eventually* deploy.
+The official website is live at [nobsnow.com](https://nobsnow.com/), and where the `main` branch automatically deploys via GitHub pages.
 
-A GitHub Pages deployment is created [here](https://catfxngs.github.io/nobsnow/) for the `dev` branch.
+All work is done in the `dev` branch before production. There is no deployment of this branch.
 
 Currently, the project is a static site utilizing **HTML**, **CSS/SCSS**, and **JavaScript**.
 
