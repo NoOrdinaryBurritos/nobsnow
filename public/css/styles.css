@@ -246,10 +246,10 @@ img {
 
 /*========== HOME ==========*/
 .home__container {
-  min-height: calc(100vh - var(--header-height));
-  align-content: start;
+  height: calc(100vh - var(--header-height));
+  align-content: center;
   align-items: center;
-  padding-top: 4rem;
+  position: relative;
 }
 .home__data{
   text-align: center;
@@ -296,6 +296,37 @@ img {
 .home__container .home.section.bd-container {
   margin: 0;
   background-color: transparent;
+}
+
+/* Cool little scroll indciator with a bouncy animation */
+.scroll-indicator {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--first-color);
+  font-size: 2rem;
+  animation: bounce 2s infinite;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  z-index: 100;
+}
+
+.scroll-indicator.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-5px);
+  }
 }
 
 /*========== BUTTONS ==========*/
@@ -527,9 +558,8 @@ img {
     margin-left: var(--mb-2);
   }
   .home__container {
-    min-height: 100vh;
+    height: calc(100vh - var(--header-height));
     justify-items: center;
-    padding-top: 8rem;
   }
   .services__container,
   .menu__container {
@@ -566,14 +596,13 @@ img {
 /* For tall screens on mobile and desktop*/
 @media screen and (min-height: 721px) {
   .home__container {
-    height: 640px;
+    height: calc(100vh - var(--header-height));
   }
 }
 /* Sidebar fix for mobile */
 @media screen and (max-width: 575px) {
   .home__container {
-    height: calc(120vh - var(--header-height)); /* This will probably need tweaking based on viewport variations!! */
-    padding-top: var(--header-height); /* Padding equal to height of nav bar to prevent overlap! */
+    height: calc(100vh - var(--header-height));
     align-content: center;
   }
   .home__title, .home__subtitle {

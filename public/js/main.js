@@ -136,3 +136,32 @@ document.addEventListener('DOMContentLoaded', function() {
     setInterval(changeImage, 4000);
 });
 
+// ! SCROLL DOWN INDICATOR ! //
+// TODO: Write this code better to make it easier to scale into other situations. //
+// USED FOR index.html (113-117) //
+document.addEventListener('DOMContentLoaded', function() {
+    const scrollIndicator = document.getElementById('scroll-indicator');
+    const aboutSection = document.getElementById('about'); // This is what determines the section to scroll to
+    
+    // Add click functionality that scrolls to specified section
+    scrollIndicator.addEventListener('click', function() {
+        aboutSection.scrollIntoView({ behavior: 'smooth' });
+    });
+    
+    // Hides indicator when user starts scrolling
+    function checkScrollIndicator() {
+        const aboutPosition = aboutSection.offsetTop;
+        const scrollPosition = window.scrollY;
+        const windowHeight = window.innerHeight;
+        
+        // Hides indicator when section comes into view
+        if (scrollPosition > windowHeight * 0.3) {
+            scrollIndicator.classList.add('hidden');
+        } else {
+            scrollIndicator.classList.remove('hidden');
+        }
+    }
+    
+    window.addEventListener('scroll', checkScrollIndicator);
+});
+
