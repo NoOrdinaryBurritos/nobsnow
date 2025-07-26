@@ -509,6 +509,16 @@ img {
 }
 
 /*========== MEDIA QUERIES ==========*/
+/* Keeps a single column layout on very small screens */
+@media screen and (max-width: 575px) {
+  .home__container,
+  .about__container,
+  .app__container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
 @media screen and (min-width: 576px) {
   .home__container,
   .about__container,
@@ -596,14 +606,16 @@ img {
 /* For tall screens on mobile and desktop*/
 @media screen and (min-height: 721px) {
   .home__container {
-    height: calc(100vh - var(--header-height));
+    height: calc(100vh - var(--header-height)); /* Makes sure the home container stays below the header */
   }
 }
 /* Sidebar fix for mobile */
 @media screen and (max-width: 575px) {
   .home__container {
-    height: calc(100vh - var(--header-height));
+    height: auto; /* Yeah this might not be the best solution lol */
+    min-height: calc(100vh - var(--header-height)); /* Also making sure we stay below the header */
     align-content: center;
+    padding-bottom: 0;
   }
   .home__title, .home__subtitle {
     text-align: center;
@@ -612,6 +624,16 @@ img {
   .home__container .home.section.bd-container {
     margin-left: auto;
     margin-right: auto;
+    padding: 1rem 0;
+  }
+  /* Ensure about section doesn't overlap */
+  .about.section {
+    padding-top: 2rem;
+  }
+  /* Fix grid layout for mobile */
+  .home__container.bd-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
   }
 }
 
